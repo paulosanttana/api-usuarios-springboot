@@ -16,13 +16,13 @@ public class UsuarioController {
         this.repository = repository;
     }
 
-    //CREATE
+    // CREATE
     @PostMapping
     public Usuario criar(@RequestBody Usuario usuario) {
         return repository.save(usuario);
     }
 
-    //READ - buscar todos
+    // READ - buscar todos
     @GetMapping
     public List<Usuario> listar() {
         return repository.findAll();
